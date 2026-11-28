@@ -10,6 +10,7 @@ I use this GitHub to document tools built from real administration and troublesh
 
 | Project | What it does | Skills demonstrated |
 | --- | --- | --- |
+| [GNS3 for RHEL](https://github.com/apakoning/gns3-rhel) | Automates GNS3 installation on RHEL 9, including executable discovery, emulator builds, QEMU/KVM, VNC and live Wireshark capture. Validated on RHEL 9.9 VMs. | Bash, Python, RHEL, dependency management, KVM/QEMU, networking, regression testing, GitHub Actions |
 | [Linux System Inventory](https://github.com/apakoning/linux-system-inventory) | Collects hardware, software, network and service reports into a local inventory archive. | Bash, Linux diagnostics, RHEL/DNF, system documentation |
 | [Network Analyzer](https://github.com/apakoning/network-analyzer) | Records throughput, latency and jitter, then produces summaries and graphs. | Python, Bash, CSV processing, pandas, matplotlib, networking |
 | [Termcap Auto Wizard](https://github.com/apakoning/TermcapAutoWizard) | Generates terminal-aware colour settings for readable manual pages. | Bash, terminal capabilities, interactive CLI design |
