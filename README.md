@@ -10,11 +10,11 @@ I use this GitHub to document tools built from real administration and troublesh
 
 | Project | What it does | Skills demonstrated |
 | --- | --- | --- |
-| [GNS3 for RHEL](https://github.com/apakoning/gns3-rhel) | Automates GNS3 installation on RHEL 9, including executable discovery, emulator builds, QEMU/KVM, VNC and live Wireshark capture. Validated on RHEL 9.9 VMs. | Bash, Python, RHEL, dependency management, KVM/QEMU, networking, regression testing, GitHub Actions |
-| [Linux System Inventory](https://github.com/apakoning/linux-system-inventory) | Collects hardware, software, network and service reports into a local inventory archive. | Bash, Linux diagnostics, RHEL/DNF, system documentation |
-| [Network Analyzer](https://github.com/apakoning/network-analyzer) | Records throughput, latency and jitter, then produces summaries and graphs. | Python, Bash, CSV processing, pandas, matplotlib, networking |
-| [Termcap Auto Wizard](https://github.com/apakoning/TermcapAutoWizard) | Generates terminal-aware colour settings for readable manual pages. | Bash, terminal capabilities, interactive CLI design |
-| [Handy-Scripts](https://github.com/apakoning/Handy-Scripts) | Practical administration, setup, backup and desktop utilities, with a documented script catalogue. | Linux administration, troubleshooting, automation |
+| [GNS3 for RHEL](https://github.com/apakoning/gns3-rhel) | Sets up a virtual networking lab on Red Hat Enterprise Linux so you can build and test networks without physical routers or switches. Automates installation and supporting tools; tested on RHEL 9.9 virtual machines. | Bash, Python, RHEL, dependency management, KVM/QEMU, networking, regression testing, GitHub Actions |
+| [Linux System Inventory](https://github.com/apakoning/linux-system-inventory) | Creates a searchable report of a Linux computer's hardware, installed software, storage, networking and services, making it easier to document systems and investigate problems. | Bash, Linux diagnostics, RHEL/DNF, system documentation |
+| [Network Analyzer](https://github.com/apakoning/network-analyzer) | Measures internet speed and connection responsiveness over time, then creates graphs and summaries to help spot performance problems. | Python, Bash, CSV processing, pandas, matplotlib, networking |
+| [Termcap Auto Wizard](https://github.com/apakoning/TermcapAutoWizard) | Makes Linux help manuals easier to read by adding colour to headings and highlighted text, with themes suited to your terminal. | Bash, terminal capabilities, interactive CLI design |
+| [Handy-Scripts](https://github.com/apakoning/Handy-Scripts) | A collection of practical tools for checking Linux systems, troubleshooting problems, testing networks, managing local services and preparing backups. | Linux administration, troubleshooting, automation |
 
 ## Technical foundation
 
